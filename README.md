@@ -645,6 +645,10 @@ plt.show()
 <img width="727" height="472" alt="WhatsApp Image 2026-11-02 at 10 30 05 AM" src="https://github.com/user-attachments/assets/f9ed5b93-6535-4ca7-9958-b3fbc36e1ad2" />
 <img width="692" height="510" alt="WhatsApp Image 2026-11-02 at 10 30 11 AM" src="https://github.com/user-attachments/assets/272f7b98-8925-4f70-9c28-93206fd042a5" />
 
+OUTPUT: https://colab.research.google.com/drive/19GJkgCJKQppv7dffOv5ZPQ0sJNzNPpMQ#scrollTo=7BZvQiby6Zce
+
+
+
 
 ## RESULT
 Thus, Linear Regression and other regression models were successfully applied for house price prediction, and their performance was compared using standard regression evaluation metrics.
